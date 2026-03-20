@@ -1,0 +1,45 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#EEEEEE"
+    android:padding="25dp">
+
+    <TextView
+        android:text="Profile"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:src="@android:drawable/ic_menu_myplaces"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:text="Student Name"
+        android:textSize="20sp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView android:text="Class:"/>
+    <TextView android:text="Roll No:"/>
+    <TextView android:text="Email:"/>
+
+    <Button
+        android:id="@+id/btnEdit"
+        android:text="Edit Profile"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2F5DAA"
+        android:layout_marginTop="200dp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"/>
+
+</LinearLayout>
